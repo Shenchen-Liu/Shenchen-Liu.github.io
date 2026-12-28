@@ -45,7 +45,7 @@ canvas {position:relative;display:block;width:100%;height:auto}
 .signature span {color:var(--accent);font-weight:bold}
 section[id] {padding:30px 0 68px;border-top:1px solid var(--rule)}
 .section-label {gap:14px;margin-bottom:36px}
-.section-label b,.section-label span,.overline span,.chart figcaption span,time,.controls span {font:13px var(--mono)}
+.section-label b,.section-label span,.overline span,.chart figcaption span,.dates,.controls span {font:13px var(--mono)}
 .section-label b {color:var(--blue);font-weight:bold}
 .section-label span {letter-spacing:.11em;text-transform:uppercase;color:var(--muted);font-size:12px}
 h2 {font-size:20px;letter-spacing:.03em}
@@ -90,7 +90,7 @@ dd:last-child,.education small {font-size:14px;color:var(--muted)}
 .education li {padding:20px 0;border-bottom:1px solid var(--rule);font-weight:600}
 .education li:first-child {border-top:1px solid var(--rule)}
 .education small {display:block;font-weight:400;margin-top:4px}
-time {color:var(--muted)}
+.dates {color:var(--muted);white-space:nowrap}
 footer {padding:28px 0;border-top:1px solid var(--rule);font-size:14px;color:var(--muted)}
 @media(max-width:1020px) {
   .wrap {width:91%}
@@ -120,7 +120,7 @@ footer {padding:28px 0;border-top:1px solid var(--rule);font-size:14px;color:var
   dd:first-of-type {font-size:23px}
   dd:last-child {grid-column:span 2}
   .chart {padding:6%}
-  .education li {align-items:flex-start}
+  .education li {align-items:flex-start;gap:8px}
 }
 @media(max-width:500px) {
   .logo {font-size:18px;gap:5px}
@@ -132,7 +132,7 @@ footer {padding:28px 0;border-top:1px solid var(--rule);font-size:14px;color:var
   .actions {gap:20px;margin-top:23px}
   .primary {padding:10px 16px;gap:12px}
   .primary,.link,.muted {font-size:14px}
-  figcaption,.section-label span,.controls span,.chart figcaption span,time,.education small {font-size:12px}
+  figcaption,.section-label span,.controls span,.chart figcaption span,.dates,.education small {font-size:12px}
   .controls {gap:6px}
   .chart li,.chart li b {font-size:12px}
   .chart li:before {width:7px;height:7px}
