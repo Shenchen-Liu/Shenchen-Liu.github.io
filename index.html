@@ -3,122 +3,88 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>刘申臣 Shenchen Liu · AI 全栈工程师</title>
-  <meta name="description" content="刘申臣的个人主页。做大模型应用、软硬件集成和科学计算。代表作包括中医四诊采集工作站与圆盘式摩擦纳米发电机设计工具。">
-  <meta name="theme-color" content="#f8f9f5">
+  <title>刘申臣 · Shenchen Liu</title>
+  <meta name="description" content="刘申臣的个人主页。写代码，做大模型应用，也研究过摩擦纳米发电机。这里有我做的四诊工作站、开发笔记和论文。">
+  <meta name="color-scheme" content="light dark">
   <link rel="icon" href="mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="home.css">
-  <script src="home.js" defer></script>
+  <script defer src="home.js"></script>
 </head>
 <body id="top">
-  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
-    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-8-8 8 8 8-8"/></symbol>
-  </svg>
-  <header class="wrap">
-    <a class="logo" href="#top" aria-label="LSC 返回首页"><img src="mark.svg" alt="" width="34" height="34">LSC</a>
-    <nav aria-label="页面导航">
-      <a href="#work">项目</a><a href="#research">研究</a><a href="#about">关于</a>
-      <a class="github" href="https://github.com/Shenchen-Liu">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  <header>
+    <a href="#top" class="signature" aria-label="LSC，回到页首">
+      <svg viewBox="0 0 96 46" width="78" height="38" aria-hidden="true">
+        <path d="M5 32C21 25 36 7 29 5 22 3 10 33 6 37c9-5 17-7 25-5m37-20C73-2 31 14 42 20c8 4 21 3 13 10-6 5-25 10-26 7-1-3 9-6 15-7m39-15C92-2 54 24 63 32c4 4 17-3 21-8" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/>
+        <circle cx="89" cy="30" r="3.5" fill="#db6028"/>
+      </svg>
+    </a>
+    <nav aria-label="站内导航">
+      <a href="#work">项目</a>
+      <a href="#notes">笔记</a>
+      <a href="#research">论文</a>
+      <a href="https://github.com/Shenchen-Liu" class="external">GitHub</a>
+      <button class="theme" type="button" aria-label="切换深浅配色" hidden>
+        <svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg>
+        <svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
+      </button>
     </nav>
   </header>
-  <main class="wrap">
-    <section class="hero" aria-label="个人简介">
-      <div class="intro">
-        <p class="eyebrow"><i></i> AI 全栈工程师 <span>/</span> 大模型应用开发</p>
-        <h1>刘申臣 <em lang="en">Shenchen Liu</em></h1>
-        <p class="bio">我做大模型应用和软硬件集成。在中国科学院北京纳米能源与系统研究所，我主导开发了双屏四诊工作站，让医助在一次接诊中完成多模态采集与复核。</p>
-        <div class="actions">
-          <a class="primary" href="#work">查看项目 <svg aria-hidden="true"><use href="#down"/></svg></a>
-          <a class="link" href="#research">研究与论文 <svg aria-hidden="true"><use href="#down"/></svg></a>
+  <main>
+    <section class="intro" id="about" aria-labelledby="name">
+      <div>
+        <h1 id="name">刘申臣 <span lang="en">Shenchen Liu</span></h1>
+        <p>你好，我是申臣，做全栈开发和大模型应用。</p>
+        <p>本科在中南民族大学读计算机，硕士在中国科学院大学读材料。那几年写的代码，一部分用来研究发电机，另一部分跑在了下面这台机器上。</p>
+      </div>
+      <img src="media/desk.svg" width="280" height="240" alt="一只趴在老式电脑上打盹的橘猫">
+    </section>
+
+    <section id="work" aria-labelledby="work-title">
+      <div class="headline">
+        <h2 id="work-title">中医四诊工作站</h2>
+        <a class="external" href="/TCM-AI-Portfolio/">项目主页</a>
+      </div>
+      <p>这是我在中科院北京纳米能源与系统研究所做的项目，我负责工作站的软件设计与开发。患者跟着数字人回答问题、拍照、测脉，医助在另一块屏幕上核对资料，生成电子病案。</p>
+      <figure>
+        <div class="frames">
+          <img src="media/station.jpg" width="1800" height="645" alt="同一台工作站的两面，左图是医助操作台，右图是患者屏和脉诊仪">
+          <img src="media/case.png" width="1440" height="756" alt="电子病案里的脉搏热力图与寸关尺波形" hidden>
         </div>
-      </div>
-      <div class="plot" aria-hidden="true">
-        <canvas width="1200" height="820"></canvas>
-        <div class="signature" lang="en"><b>L</b>ife <b>S</b>till <b>C</b>ompiling<span>.</span></div>
-      </div>
+        <figcaption>
+          <span aria-live="polite">医助端（左）和患者端（右）</span>
+          <button class="switch" type="button" hidden>看脉诊回放</button>
+        </figcaption>
+      </figure>
     </section>
 
-    <section id="work">
-      <div class="section-label"><b>01</b><h2>代表项目</h2><span lang="en">Selected work</span></div>
-      <div class="spread">
-        <figure class="showcase">
-          <div class="photos">
-            <img src="media/station.jpg" width="1800" height="645" alt="患者侧的交互屏、云台摄像头和电子脉诊仪">
-            <img src="media/station.jpg" width="1800" height="645" alt="医助侧的控制屏、工作站主机和采集设备" hidden>
-            <img src="media/case.png" width="1440" height="756" alt="病案回放中的脉搏热力图和寸关尺三路波形" hidden>
-          </div>
-          <figcaption>
-            <span id="view" aria-live="polite">患者端 · 数字人与采集设备</span>
-            <div class="controls" hidden>
-              <button aria-label="上一张" data-step="-1">←</button>
-              <span id="count">1 / 3</span>
-              <button aria-label="下一张" data-step="1">→</button>
-            </div>
-          </figcaption>
-        </figure>
-        <article>
-          <div class="overline">产品与技术负责人 <span>v1.0.13</span></div>
-          <h3>中医四诊采集工作站</h3>
-          <p>原先，问诊记录、面舌照片和脉搏信号分散在不同设备上。我用 LangGraph 编排采集流程，让本地 Qwen 提取问诊字段，按缺项补问。</p>
-          <p>患者跟随数字人作答、拍照、测脉。医助在另一屏核对资料、按需重采，确认后生成电子病案。我们用约三个月完成原型，随后在合作医院试用。</p>
-          <ul class="tags"><li>Qwen</li><li>LangGraph</li><li>FastAPI</li><li>Vue / Electron</li></ul>
-          <div class="actions">
-            <a class="link" href="/TCM-AI-Portfolio/">查看完整作品集 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-            <a class="muted" href="https://github.com/Shenchen-Liu/TCM-AI-Portfolio">GitHub 文档 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-          </div>
-        </article>
+    <section id="notes" aria-labelledby="notes-title">
+      <div class="headline">
+        <h2 id="notes-title">开发笔记</h2>
+        <a class="external" href="https://github.com/Shenchen-Liu/TCM-AI-Portfolio">项目文档</a>
       </div>
-      <dl class="results">
-        <div><dt>问诊响应时间</dt><dd>10.70 <span>→</span> 1.82 <small>秒</small></dd><dd>识别返回至下一问开播，优化后取 6 轮均值</dd></div>
-        <div><dt>问诊字段状态判断</dt><dd>33 <span>/</span> 33 <small>项</small></dd><dd>15 个专项样例，区分否定、未知与漏答</dd></div>
-        <div><dt>算法服务化</dt><dd>4 <small>组服务</small> <span>·</span> 9 <small>个接口</small></dd><dd>工作站与健康管理 App 复用视觉算法</dd></div>
-      </dl>
+      <ul>
+        <li><a href="https://github.com/Shenchen-Liu/TCM-AI-Portfolio/blob/main/docs/llm-workflow.md"><span>说了「记不清」，为什么还要再问一遍？</span><small>语音问诊</small></a></li>
+        <li><a href="https://github.com/Shenchen-Liu/TCM-AI-Portfolio/blob/main/docs/multimodal.md"><span>从 1,590 个传感单元里找脉搏</span><small>信号处理</small></a></li>
+        <li><a href="https://github.com/Shenchen-Liu/TCM-AI-Portfolio/blob/main/docs/engineering-cases.md"><span>重拍时，旧照片什么时候删？</span><small>数据保存</small></a></li>
+      </ul>
     </section>
 
-    <section id="research">
-      <div class="section-label"><b>02</b><h2>研究与论文</h2><span lang="en">Research</span></div>
-      <div class="spread">
-        <article>
-          <div class="overline">第一作者 <span>Materials · 2026</span></div>
-          <h3>圆盘式摩擦纳米发电机设计</h3>
-          <p>仿真中性能最高的设计，遇到制造误差后还能保持优势吗？</p>
-          <p>我将器件性能拆解为电荷转移和电容两个通道，用 1,944 组 COMSOL 仿真训练多输出代理模型。通过评估 7,776 个设计点，找出对尺寸偏差更稳健的参数范围。</p>
-          <p>数据、模型和交互式设计工具已开源。</p>
-          <div class="actions">
-            <a class="link" href="https://doi.org/10.3390/ma19122607">阅读论文 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-            <a class="muted" href="https://github.com/Shenchen-Liu/Mechanism-resolved-design-of-disk-TENGs">代码与数据 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-          </div>
-        </article>
-        <figure class="chart">
-          <figcaption>不同性能主导机制的分布 <span>n = 7,776</span></figcaption>
-          <div class="chart-body">
-            <div class="donut" aria-hidden="true"><div>7,776<small>设计点</small></div></div>
-            <ul>
-              <li>电荷主导 <b>58.6%</b></li>
-              <li>混合机制 <b>36.1%</b></li>
-              <li>电容主导 <b>5.3%</b></li>
-            </ul>
-          </div>
-        </figure>
+    <section id="research" aria-labelledby="paper-title">
+      <div class="headline">
+        <h2 id="paper-title">圆盘式摩擦纳米发电机</h2>
+        <small><i>Materials</i> · 2026 · 第一作者</small>
       </div>
-    </section>
-
-    <section id="about">
-      <div class="section-label"><b>03</b><h2>关于我</h2><span lang="en">About</span></div>
-      <div class="spread">
-        <article>
-          <h3>从计算机科学到材料研究</h3>
-          <p>本科时学习计算机科学，读研后开始用机器学习研究器件设计。做四诊工作站时，我又回到软件工程，负责从需求梳理、模型部署到设备联调和桌面交付的全过程。</p>
-          <a class="link" href="https://github.com/Shenchen-Liu">GitHub · Shenchen-Liu <svg aria-hidden="true"><use href="#arrow"/></svg></a>
-        </article>
-        <ul class="education">
-          <li><span>中国科学院大学<small>工学硕士 · 纳米科学与工程学院</small></span><span class="dates">2023 — 2026</span></li>
-          <li><span>中南民族大学<small>工学学士 · 计算机科学与技术</small></span><span class="dates">2015 — 2019</span></li>
-        </ul>
-      </div>
+      <p>如果两片圆盘的间距比图纸上多了一点，发电机的性能会差多少？</p>
+      <p>我用 1,944 组仿真数据训练了一个模型，比较了 7,776 种设计。有些设计的峰值稍低，尺寸偏离预期时，性能却稳定得多。</p>
+      <p class="links">
+        <a class="external" href="https://doi.org/10.3390/ma19122607">论文原文</a>
+        <a class="external" href="https://github.com/Shenchen-Liu/Mechanism-resolved-design-of-disk-TENGs">模型与数据</a>
+      </p>
     </section>
   </main>
-  <footer class="wrap"><span>© 2026 Shenchen Liu</span><a href="#top">返回顶部 ↑</a></footer>
+  <footer>
+    <span lang="en"><b>L</b>ife <b>S</b>till <b>C</b>ompiling<span>.</span></span>
+    <a href="#top">回到顶部 ↑</a>
+  </footer>
 </body>
 </html>
